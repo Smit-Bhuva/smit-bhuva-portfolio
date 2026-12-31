@@ -26,9 +26,9 @@
 
 ## Phase 4: Performance & SEO Optimization
 
-- [x] **PERF-01**: Heavy images (`Soil-Loss-Classes.png`, `project-web-gis.png`, `Profile_Photo.png`, `click.jpeg`, `Heatwave.png`, and oversized thumbnails/favicon) are compressed/converted to optimized formats (e.g., WebP with PNG/JPEG OG fallback as needed), cutting total image payload significantly.
-- [x] **PERF-02**: Project card `<img>` elements include explicit `width` and `height` attributes (or matching aspect-ratio reservations) to prevent layout shift (CLS).
-- [x] **SEO-01**: Canonical URL, Open Graph, Twitter Card, and JSON-LD `Person` metadata match current copy, resume/links, and final image paths.
+- [ ] **PERF-01**: Heavy images (`Soil-Loss-Classes.png`, `project-web-gis.png`, `Profile_Photo.png`, `click.jpeg`, `Heatwave.png`, and oversized thumbnails/favicon) are compressed/converted to optimized formats (e.g., WebP with PNG/JPEG OG fallback as needed), cutting total image payload significantly.
+- [ ] **PERF-02**: Project card `<img>` elements include explicit `width` and `height` attributes (or matching aspect-ratio reservations) to prevent layout shift (CLS).
+- [ ] **SEO-01**: Canonical URL, Open Graph, Twitter Card, and JSON-LD `Person` metadata match current copy, resume/links, and final image paths.
 
 ## Phase 5: Automated QA & CI
 
