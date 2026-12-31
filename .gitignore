@@ -1,0 +1,24 @@
+# Dependencies & Playwright outputs
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+
+# Local tooling, planning, and AI assistant metadata
+.gemini/
+.impeccable/
+.planning/
+
+# Nested repo directory
+smit-bhuva-portfolio/
+
+# Local docs not needed to serve the site
+DEPLOYMENT.md
+TODO.md
+
+# Tests & CI (not required to deploy static site)
+.github/
+tests/
+playwright.config.js
+package.json
+package-lock.json
